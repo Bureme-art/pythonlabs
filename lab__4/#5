@@ -1,0 +1,14 @@
+students = [
+    {"name": "Игорь", "score": 85, "attempts": 2},
+    {"name": "Святополк", "score": 55, "attempts": 1},
+    {"name": "Олег", "score": 90, "attempts": 4},
+    {"name": "Евдакия", "score": 70, "attempts": 3}
+]
+a = []
+for st in students:
+    if st["score"] >= 60 and st["attempts"] <= 3:
+        a.append(st["name"])
+comp = [st["name"] for st in students if st["score"] >= 60 and st["attempts"] <= 3]
+
+print(a)
+print(comp)

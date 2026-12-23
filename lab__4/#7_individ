@@ -1,0 +1,15 @@
+ticket_id = [101, 102, 103, 104]
+statuses = ["open", "closed", "open", "open"]
+priorities = ["low", "high", "high", "medium"]
+tickets = {}
+for i in range(len(ticket_id)):
+    tickets[ticket_id[i]] = statuses[i]
+print("Словарь заявок:")
+print(tickets)
+high_tickets = []
+for i in range(len(ticket_ids)):
+    if statuses[i] == "open" and priorities[i] == "high":
+        high_tickets.append(ticket_ids[i])
+
+print("Открытые заявки высокого приоритета:")
+print(high_tickets)

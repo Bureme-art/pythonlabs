@@ -1,0 +1,19 @@
+import time
+sizes = [10_000, 100_000, 1_000_000]
+for size in sizes:
+    data = list(range(size))
+    start = time.time() #замер для цикла с append
+    res = []
+    for x in data:
+        if x % 2 == 0:
+            res.append(x**2)
+    timee1 = time.time() - start
+    
+    #замер для list comprehension
+    start = time.time()
+    res_comp = [x**2 for x in data if x % 2 == 0]
+    time_comp = time.time() - start
+    
+    print(f"Размер: {size}")
+    print(f"  Цикл: {timee1:.5f} с")
+    print(f"  Comp: {time_comp:.5f} с")

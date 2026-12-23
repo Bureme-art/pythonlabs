@@ -1,0 +1,4 @@
+name = ["Степан", "Семен", "Виталик"]
+ocenka= [2, 4, 3]
+for name, grade in zip(names, grades):
+    print(f"{name}: {grade}")

@@ -1,0 +1,7 @@
+words11 = ["интернационализироваться", "питуния", "интернационализироваться", "суд"]
+len_dict = {}
+for word in words11:
+    len_dict[word] = len(word)
+len_dict_comp = {word: len(word) for word in words11}
+print(len_dict)
+print(len_dict_comp)
