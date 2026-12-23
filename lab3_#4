@@ -1,0 +1,20 @@
+import sys
+#Создание словаря
+user_dict = {
+    101: "как бы ни был мир ужасен",
+    102: "как бы ни был мир жесток",
+    103: "борись!"
+}
+known_key = 103 # Получение значения по известному ключу
+print(f"Поиск по ключу {known_key}: {user_dict.get(known_key)}")
+#Сравнение веса пустого списка, кортежа, множества и словаря
+listt = []
+tuplee = ()
+sett = set()
+dictt = {}
+
+print("Размер пустых контейнеров в памяти (байты):")
+print(f"Список (`list`): {sys.getsizeof(listt)} байт")
+print(f"Кортеж (`tuple`): {sys.getsizeof(tuplee)} байт")
+print(f"Множество (`set`): {sys.getsizeof(sett)} байт")
+print(f"Словарь (`dict`): {sys.getsizeof(dictt)} байт")

@@ -1,0 +1,32 @@
+sklad = ("Северный", "ул. Заводская, 8", "20.10.2026")
+postavki = ["P-41", "P-42", "P-43", "P-44", "P-45", "P-46"]
+artikuly = {"A-100", "A-132", "A-154", "A-181", "A-205", "A-220"}
+tovary = {
+    "A-100": "Кабель USB-C",
+    "A-132": "Клавиатура",
+    "A-154": "Мышь компьютерная",
+    "A-181": "Монитор",
+    "A-205": "Флеш-накопитель",
+    "A-220": "Наушники"
+}
+print(f"Склад: {sklad[0]}, {sklad[1]}, инвентаризация {sklad[2]}")
+print(f"Поставки в порядке поступления: {', '.join(postavki)}")
+print(f"Принятые артикулы: {', '.join(sorted(artikuly))}")
+print("Товары:")
+for k, v in tovary.items():
+    print(k, "-", v)
+
+# добавление новой поставки
+novaya_postavka = "P-47"
+postavki.append(novaya_postavka)
+print(f"После добавления поставки: {', '.join(postavki)}")
+# проверка наличия артикула среди принятых товаров
+proverka_artikula = "A-154"
+if proverka_artikula in artikuly:
+    print(f"Товар с артикулом {proverka_artikula} принят: да")
+else:
+    print(f"Товар с артикулом {proverka_artikula} принят: нет")
+# поиск названия товара по артикулу
+poisk_artikula = "A-132"
+nazvanie = tovary.get(poisk_artikula, "Товар не найден")
+print(f"Название товара {poisk_artikula}: {nazvanie}")
